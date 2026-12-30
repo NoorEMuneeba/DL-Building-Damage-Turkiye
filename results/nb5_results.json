@@ -1,0 +1,714 @@
+{
+ "pretraining_sets": [
+  {
+   "set": "PRE: 3 earthquakes",
+   "split": "train",
+   "events": 3,
+   "intact": 9973,
+   "damaged": 176,
+   "destroyed": 177,
+   "total": 10326
+  },
+  {
+   "set": "PRE: 3 earthquakes",
+   "split": "val",
+   "events": 3,
+   "intact": 1572,
+   "damaged": 21,
+   "destroyed": 34,
+   "total": 1627
+  },
+  {
+   "set": "PREALL: 13 non-T\u00fcrkiye events",
+   "split": "train",
+   "events": 13,
+   "intact": 78058,
+   "damaged": 9232,
+   "destroyed": 7170,
+   "total": 94460
+  },
+  {
+   "set": "PREALL: 13 non-T\u00fcrkiye events",
+   "split": "val",
+   "events": 13,
+   "intact": 12484,
+   "damaged": 1640,
+   "destroyed": 1601,
+   "total": 15725
+  }
+ ],
+ "test": {
+  "B0_full": {
+   "macro_f1": [
+    0.481,
+    0.0039
+   ],
+   "f1_intact": [
+    0.9772,
+    0.0018
+   ],
+   "f1_damaged": [
+    0.1435,
+    0.0169
+   ],
+   "f1_destroyed": [
+    0.3223,
+    0.0056
+   ],
+   "destroyed_recall": [
+    0.3511,
+    0.0763
+   ],
+   "merged_damage_f1": [
+    0.3278,
+    0.0266
+   ]
+  },
+  "E1_full": {
+   "macro_f1": [
+    0.4967,
+    0.0062
+   ],
+   "f1_intact": [
+    0.978,
+    0.0021
+   ],
+   "f1_damaged": [
+    0.1572,
+    0.0091
+   ],
+   "f1_destroyed": [
+    0.3548,
+    0.0113
+   ],
+   "destroyed_recall": [
+    0.3274,
+    0.0246
+   ],
+   "merged_damage_f1": [
+    0.3342,
+    0.0104
+   ]
+  },
+  "E2_full": {
+   "macro_f1": [
+    0.5141,
+    0.0051
+   ],
+   "f1_intact": [
+    0.9755,
+    0.0013
+   ],
+   "f1_damaged": [
+    0.1834,
+    0.0075
+   ],
+   "f1_destroyed": [
+    0.3833,
+    0.0102
+   ],
+   "destroyed_recall": [
+    0.432,
+    0.0157
+   ],
+   "merged_damage_f1": [
+    0.3582,
+    0.0059
+   ]
+  },
+  "ORD_full": {
+   "macro_f1": [
+    0.499,
+    0.0055
+   ],
+   "f1_intact": [
+    0.9781,
+    0.0033
+   ],
+   "f1_damaged": [
+    0.1546,
+    0.0335
+   ],
+   "f1_destroyed": [
+    0.3644,
+    0.0229
+   ],
+   "destroyed_recall": [
+    0.3491,
+    0.041
+   ],
+   "merged_damage_f1": [
+    0.3357,
+    0.0164
+   ]
+  },
+  "SSL_full": {
+   "macro_f1": [
+    0.5012,
+    0.0048
+   ],
+   "f1_intact": [
+    0.9766,
+    0.002
+   ],
+   "f1_damaged": [
+    0.1753,
+    0.0169
+   ],
+   "f1_destroyed": [
+    0.3518,
+    0.0017
+   ],
+   "destroyed_recall": [
+    0.3491,
+    0.0516
+   ],
+   "merged_damage_f1": [
+    0.3433,
+    0.0137
+   ]
+  },
+  "B0_10pct": {
+   "macro_f1": [
+    0.398,
+    0.0041
+   ],
+   "f1_intact": [
+    0.9724,
+    0.0022
+   ],
+   "f1_damaged": [
+    0.097,
+    0.0185
+   ],
+   "f1_destroyed": [
+    0.1244,
+    0.0072
+   ],
+   "destroyed_recall": [
+    0.1124,
+    0.036
+   ],
+   "merged_damage_f1": [
+    0.1774,
+    0.0323
+   ]
+  },
+  "E1_10pct": {
+   "macro_f1": [
+    0.4104,
+    0.0129
+   ],
+   "f1_intact": [
+    0.969,
+    0.0056
+   ],
+   "f1_damaged": [
+    0.1175,
+    0.0074
+   ],
+   "f1_destroyed": [
+    0.1448,
+    0.0429
+   ],
+   "destroyed_recall": [
+    0.1874,
+    0.0917
+   ],
+   "merged_damage_f1": [
+    0.2296,
+    0.0308
+   ]
+  },
+  "E2_10pct": {
+   "macro_f1": [
+    0.4192,
+    0.0212
+   ],
+   "f1_intact": [
+    0.9771,
+    0.0047
+   ],
+   "f1_damaged": [
+    0.0937,
+    0.0702
+   ],
+   "f1_destroyed": [
+    0.1868,
+    0.0831
+   ],
+   "destroyed_recall": [
+    0.1538,
+    0.0626
+   ],
+   "merged_damage_f1": [
+    0.2062,
+    0.0295
+   ]
+  },
+  "SSL_10pct": {
+   "macro_f1": [
+    0.4103,
+    0.0078
+   ],
+   "f1_intact": [
+    0.9758,
+    0.0075
+   ],
+   "f1_damaged": [
+    0.1142,
+    0.0284
+   ],
+   "f1_destroyed": [
+    0.141,
+    0.0476
+   ],
+   "destroyed_recall": [
+    0.1105,
+    0.0362
+   ],
+   "merged_damage_f1": [
+    0.2033,
+    0.0165
+   ]
+  },
+  "PRE": {
+   "macro_f1": [
+    0.3333,
+    0.0088
+   ],
+   "f1_intact": [
+    0.9809,
+    0.0015
+   ],
+   "f1_damaged": [
+    0.019,
+    0.0278
+   ],
+   "f1_destroyed": [
+    0.0,
+    0.0
+   ],
+   "destroyed_recall": [
+    0.0,
+    0.0
+   ],
+   "merged_damage_f1": [
+    0.0193,
+    0.0267
+   ]
+  },
+  "PREALL": {
+   "macro_f1": [
+    0.3194,
+    0.0051
+   ],
+   "f1_intact": [
+    0.9154,
+    0.0135
+   ],
+   "f1_damaged": [
+    0.0252,
+    0.0037
+   ],
+   "f1_destroyed": [
+    0.0178,
+    0.007
+   ],
+   "destroyed_recall": [
+    0.0335,
+    0.0149
+   ],
+   "merged_damage_f1": [
+    0.0386,
+    0.006
+   ]
+  }
+ },
+ "val": {
+  "B0_full": [
+   0.5164,
+   0.0086
+  ],
+  "E1_full": [
+   0.5317,
+   0.0069
+  ],
+  "E2_full": [
+   0.5264,
+   0.0063
+  ],
+  "ORD_full": [
+   0.5326,
+   0.0086
+  ],
+  "SSL_full": [
+   0.5092,
+   0.0132
+  ],
+  "B0_10pct": [
+   0.4535,
+   0.0185
+  ],
+  "E1_10pct": [
+   0.4509,
+   0.0172
+  ],
+  "E2_10pct": [
+   0.4742,
+   0.0082
+  ],
+  "SSL_10pct": [
+   0.4453,
+   0.0079
+  ],
+  "PRE": [
+   0.3785,
+   0.0107
+  ],
+  "PREALL": [
+   0.7581,
+   0.0018
+  ]
+ },
+ "per_run": [
+  {
+   "run_id": "PREALL_s13",
+   "test_macro_f1": 0.3191,
+   "val_macro_f1": 0.7597,
+   "best_epoch": 9,
+   "train_time_min": 10.39
+  },
+  {
+   "run_id": "E2_full_s13",
+   "test_macro_f1": 0.5083,
+   "val_macro_f1": 0.52,
+   "best_epoch": 5,
+   "train_time_min": 6.89
+  },
+  {
+   "run_id": "E2_10pct_s13",
+   "test_macro_f1": 0.4374,
+   "val_macro_f1": 0.4834,
+   "best_epoch": 2,
+   "train_time_min": 4.31
+  },
+  {
+   "run_id": "PREALL_s42",
+   "test_macro_f1": 0.3248,
+   "val_macro_f1": 0.7584,
+   "best_epoch": 10,
+   "train_time_min": 10.22
+  },
+  {
+   "run_id": "E2_full_s42",
+   "test_macro_f1": 0.5161,
+   "val_macro_f1": 0.5266,
+   "best_epoch": 4,
+   "train_time_min": 6.45
+  },
+  {
+   "run_id": "E2_10pct_s42",
+   "test_macro_f1": 0.4241,
+   "val_macro_f1": 0.4716,
+   "best_epoch": 6,
+   "train_time_min": 7.51
+  },
+  {
+   "run_id": "PREALL_s2026",
+   "test_macro_f1": 0.3145,
+   "val_macro_f1": 0.7561,
+   "best_epoch": 9,
+   "train_time_min": 10.08
+  },
+  {
+   "run_id": "E2_full_s2026",
+   "test_macro_f1": 0.5178,
+   "val_macro_f1": 0.5327,
+   "best_epoch": 4,
+   "train_time_min": 6.35
+  },
+  {
+   "run_id": "E2_10pct_s2026",
+   "test_macro_f1": 0.396,
+   "val_macro_f1": 0.4677,
+   "best_epoch": 3,
+   "train_time_min": 5.16
+  },
+  {
+   "run_id": "ORD_full_s13",
+   "test_macro_f1": 0.4979,
+   "val_macro_f1": 0.5234,
+   "best_epoch": 5,
+   "train_time_min": 6.88
+  },
+  {
+   "run_id": "ORD_full_s42",
+   "test_macro_f1": 0.4942,
+   "val_macro_f1": 0.5406,
+   "best_epoch": 4,
+   "train_time_min": 6.3
+  },
+  {
+   "run_id": "ORD_full_s2026",
+   "test_macro_f1": 0.505,
+   "val_macro_f1": 0.5338,
+   "best_epoch": 4,
+   "train_time_min": 6.13
+  },
+  {
+   "run_id": "SSL_full_s13",
+   "test_macro_f1": 0.4956,
+   "val_macro_f1": 0.5244,
+   "best_epoch": 9,
+   "train_time_min": 9.9
+  },
+  {
+   "run_id": "SSL_10pct_s13",
+   "test_macro_f1": 0.4075,
+   "val_macro_f1": 0.4533,
+   "best_epoch": 4,
+   "train_time_min": 5.9
+  },
+  {
+   "run_id": "SSL_full_s42",
+   "test_macro_f1": 0.5042,
+   "val_macro_f1": 0.503,
+   "best_epoch": 5,
+   "train_time_min": 6.25
+  },
+  {
+   "run_id": "SSL_10pct_s42",
+   "test_macro_f1": 0.4191,
+   "val_macro_f1": 0.4375,
+   "best_epoch": 3,
+   "train_time_min": 4.89
+  },
+  {
+   "run_id": "SSL_full_s2026",
+   "test_macro_f1": 0.5039,
+   "val_macro_f1": 0.5003,
+   "best_epoch": 4,
+   "train_time_min": 6.12
+  },
+  {
+   "run_id": "SSL_10pct_s2026",
+   "test_macro_f1": 0.4044,
+   "val_macro_f1": 0.4451,
+   "best_epoch": 4,
+   "train_time_min": 6.13
+  }
+ ],
+ "bootstrap": [
+  {
+   "comparison": "E2_full \u2212 B0_full",
+   "per_seed": "+0.023 / +0.038 / +0.038",
+   "mean_diff": 0.0331,
+   "ci_low": 0.0145,
+   "ci_high": 0.0508,
+   "p_better": 1.0
+  },
+  {
+   "comparison": "E2_full \u2212 E1_full",
+   "per_seed": "+0.011 / +0.013 / +0.027",
+   "mean_diff": 0.0174,
+   "ci_low": 0.0038,
+   "ci_high": 0.0327,
+   "p_better": 0.993
+  },
+  {
+   "comparison": "E2_10pct \u2212 B0_10pct",
+   "per_seed": "+0.035 / +0.029 / +0.000",
+   "mean_diff": 0.0212,
+   "ci_low": 0.0045,
+   "ci_high": 0.037,
+   "p_better": 0.991
+  },
+  {
+   "comparison": "E2_10pct \u2212 E1_10pct",
+   "per_seed": "+0.036 / -0.001 / -0.008",
+   "mean_diff": 0.0088,
+   "ci_low": -0.003,
+   "ci_high": 0.0197,
+   "p_better": 0.9225
+  },
+  {
+   "comparison": "ORD_full \u2212 B0_full",
+   "per_seed": "+0.013 / +0.017 / +0.025",
+   "mean_diff": 0.018,
+   "ci_low": 0.0021,
+   "ci_high": 0.0324,
+   "p_better": 0.9865
+  },
+  {
+   "comparison": "SSL_full \u2212 B0_full",
+   "per_seed": "+0.010 / +0.026 / +0.024",
+   "mean_diff": 0.0202,
+   "ci_low": 0.0024,
+   "ci_high": 0.0366,
+   "p_better": 0.99
+  },
+  {
+   "comparison": "SSL_10pct \u2212 B0_10pct",
+   "per_seed": "+0.005 / +0.024 / +0.009",
+   "mean_diff": 0.0123,
+   "ci_low": -0.0036,
+   "ci_high": 0.0298,
+   "p_better": 0.9185
+  }
+ ],
+ "thresholds": [
+  {
+   "config": "B0_full",
+   "test_f1_before": 0.481,
+   "test_f1_after": 0.493,
+   "damaged_recall_before": 0.131,
+   "damaged_recall_after": 0.189,
+   "destroyed_recall_before": 0.351,
+   "destroyed_recall_after": 0.304,
+   "intact_recall_after": 0.975,
+   "scale_damaged": 1.138,
+   "scale_destroyed": 0.847
+  },
+  {
+   "config": "E1_full",
+   "test_f1_before": 0.497,
+   "test_f1_after": 0.501,
+   "damaged_recall_before": 0.151,
+   "damaged_recall_after": 0.204,
+   "destroyed_recall_before": 0.327,
+   "destroyed_recall_after": 0.32,
+   "intact_recall_after": 0.973,
+   "scale_damaged": 1.201,
+   "scale_destroyed": 1.032
+  },
+  {
+   "config": "E2_full",
+   "test_f1_before": 0.514,
+   "test_f1_after": 0.522,
+   "damaged_recall_before": 0.195,
+   "damaged_recall_after": 0.236,
+   "destroyed_recall_before": 0.432,
+   "destroyed_recall_after": 0.375,
+   "intact_recall_after": 0.972,
+   "scale_damaged": 1.073,
+   "scale_destroyed": 0.812
+  },
+  {
+   "config": "ORD_full",
+   "test_f1_before": 0.499,
+   "test_f1_after": 0.503,
+   "damaged_recall_before": 0.15,
+   "damaged_recall_after": 0.158,
+   "destroyed_recall_before": 0.349,
+   "destroyed_recall_after": 0.339,
+   "intact_recall_after": 0.98,
+   "scale_damaged": 1.01,
+   "scale_destroyed": 0.912
+  },
+  {
+   "config": "SSL_full",
+   "test_f1_before": 0.501,
+   "test_f1_after": 0.493,
+   "damaged_recall_before": 0.183,
+   "damaged_recall_after": 0.229,
+   "destroyed_recall_before": 0.349,
+   "destroyed_recall_after": 0.304,
+   "intact_recall_after": 0.97,
+   "scale_damaged": 1.148,
+   "scale_destroyed": 0.912
+  },
+  {
+   "config": "B0_10pct",
+   "test_f1_before": 0.398,
+   "test_f1_after": 0.396,
+   "damaged_recall_before": 0.096,
+   "damaged_recall_after": 0.088,
+   "destroyed_recall_before": 0.112,
+   "destroyed_recall_after": 0.108,
+   "intact_recall_after": 0.975,
+   "scale_damaged": 0.957,
+   "scale_destroyed": 1.145
+  },
+  {
+   "config": "E1_10pct",
+   "test_f1_before": 0.41,
+   "test_f1_after": 0.415,
+   "damaged_recall_before": 0.126,
+   "damaged_recall_after": 0.109,
+   "destroyed_recall_before": 0.187,
+   "destroyed_recall_after": 0.148,
+   "intact_recall_after": 0.974,
+   "scale_damaged": 0.667,
+   "scale_destroyed": 0.88
+  },
+  {
+   "config": "E2_10pct",
+   "test_f1_before": 0.419,
+   "test_f1_after": 0.422,
+   "damaged_recall_before": 0.09,
+   "damaged_recall_after": 0.115,
+   "destroyed_recall_before": 0.154,
+   "destroyed_recall_after": 0.138,
+   "intact_recall_after": 0.976,
+   "scale_damaged": 10.257,
+   "scale_destroyed": 1.554
+  },
+  {
+   "config": "SSL_10pct",
+   "test_f1_before": 0.41,
+   "test_f1_after": 0.411,
+   "damaged_recall_before": 0.109,
+   "damaged_recall_after": 0.107,
+   "destroyed_recall_before": 0.11,
+   "destroyed_recall_after": 0.15,
+   "intact_recall_after": 0.972,
+   "scale_damaged": 2.806,
+   "scale_destroyed": 4.234
+  }
+ ],
+ "instances": {
+  "note": "instance files could not be matched to T\u00fcrkiye tiles",
+  "files": 1001,
+  "examples": [
+   "target_instance_level/turkey-earthquake_00000000_instance_damage.json",
+   "target_instance_level/turkey-earthquake_00000001_instance_damage.json",
+   "target_instance_level/turkey-earthquake_00000002_instance_damage.json",
+   "target_instance_level/turkey-earthquake_00000003_instance_damage.json"
+  ]
+ },
+ "ssl": {
+  "SSLSAR_s13": {
+   "run_id": "SSLSAR_s13",
+   "final_loss": 1.7646824732804909,
+   "final_contrastive_acc": 0.9944577991452992,
+   "train_time_min": 14.37,
+   "n_images": 139295,
+   "epochs": 15
+  },
+  "SSLSAR_s42": {
+   "run_id": "SSLSAR_s42",
+   "final_loss": 1.7621098308481722,
+   "final_contrastive_acc": 0.9949586004273504,
+   "train_time_min": 14.05,
+   "n_images": 139295,
+   "epochs": 15
+  },
+  "SSLSAR_s2026": {
+   "run_id": "SSLSAR_s2026",
+   "final_loss": 1.7624883733244023,
+   "final_contrastive_acc": 0.9947081997863247,
+   "train_time_min": 13.75,
+   "n_images": 139295,
+   "epochs": 15
+  }
+ },
+ "aux_exclusions": 1884,
+ "saturated_events": [],
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "gpu": "Tesla T4"
+ }
+}

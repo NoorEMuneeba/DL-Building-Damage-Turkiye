@@ -1,0 +1,4 @@
+,test_macro_f1,test_f1_intact,test_f1_damaged,test_f1_destroyed,test_destroyed_recall,val_macro_f1
+optical + mask only,0.4094,0.9767,0.106,0.1457,0.1302,0.4544
+SAR + mask only,0.4472,0.972,0.117,0.2527,0.3432,0.4986
+both (B0),0.4777,0.9791,0.1314,0.3226,0.2663,0.5236

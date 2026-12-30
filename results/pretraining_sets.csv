@@ -1,0 +1,5 @@
+set,split,events,intact,damaged,destroyed,total
+PRE: 3 earthquakes,train,3,9973,176,177,10326
+PRE: 3 earthquakes,val,3,1572,21,34,1627
+PREALL: 13 non-Türkiye events,train,13,78058,9232,7170,94460
+PREALL: 13 non-Türkiye events,val,13,12484,1640,1601,15725

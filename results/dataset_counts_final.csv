@@ -1,0 +1,13 @@
+event,split,intact,damaged,destroyed,total
+haiti-earthquake,test,1426,10,0,1436
+haiti-earthquake,train,5496,40,5,5541
+haiti-earthquake,val,741,4,0,745
+morocco-earthquake,test,608,2,0,610
+morocco-earthquake,train,1931,12,0,1943
+morocco-earthquake,val,280,2,3,285
+noto-earthquake,test,683,17,67,767
+noto-earthquake,train,2546,124,172,2842
+noto-earthquake,val,551,15,31,597
+turkey-earthquake,test,12815,278,169,13262
+turkey-earthquake,train,42847,1167,821,44835
+turkey-earthquake,val,6578,164,130,6872

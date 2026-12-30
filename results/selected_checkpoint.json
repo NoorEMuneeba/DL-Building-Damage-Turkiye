@@ -1,0 +1,4 @@
+{
+  "run_id": "E1_full_s2026",
+  "rule": "highest validation macro-F1 among B0_full / E1_full runs"
+}
