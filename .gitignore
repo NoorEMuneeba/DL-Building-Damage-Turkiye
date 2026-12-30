@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+patches/
+bright_raw/
+*.npy
+*.pt

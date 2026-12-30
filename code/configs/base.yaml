@@ -1,0 +1,15 @@
+# Shared training settings (resolved per run in runs/<run_id>/config.json)
+lr: 3.0e-4            # overridden by results/chosen_lr.json
+lr_sweep: [1.0e-4, 3.0e-4, 1.0e-3]
+lr_sweep_epochs: 6    # B0, 100%, seed 42
+weight_decay: 1.0e-4
+batch_size: 128
+epoch_size: 30000     # buildings sampled per epoch
+max_epochs: 20
+patience: 4           # early stopping on val macro-F1
+pretrain_epochs: 10   # source pre-training (Haiti, Morocco, Noto)
+dropout: 0.3
+modality: both        # both | optical | sar
+amp: true             # mixed precision
+num_workers: 2
+seeds: [13, 42, 2026]
