@@ -6,6 +6,8 @@ YCEN110 Deep Learning, Fall 2026 · Track A (Applied Deep Learning) · individua
 Each building is classified as **intact**, **damaged** or **destroyed** from a pre-event optical patch, a post-event SAR (radar) patch and its footprint, using the [BRIGHT](https://github.com/ChenHongruixuan/BRIGHT) benchmark. The main question: does supervised pre-training on other earthquakes help a model for Türkiye, especially when few Türkiye labels exist?
 
 
+**Presentation video:** https://youtu.be/yFkyBxs8EAg
+
 ## Main results (Türkiye test set, 13,262 buildings, mean ± std over 3 seeds)
 
 | Model | 100% labels | 10% labels |
